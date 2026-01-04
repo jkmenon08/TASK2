@@ -1,0 +1,17 @@
+package pl.edu.vistula.firstrestapi.product.api.request;
+
+public class ProductRequest {
+
+    private String name;
+
+    public ProductRequest() {
+    }
+
+    public ProductRequest(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+}
